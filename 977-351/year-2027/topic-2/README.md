@@ -3,7 +3,7 @@
 **Design case** — Ball-on-plate system  
 **Suggested session** — 3 hours, including a 90-minute lab
 
-In Week 1, students identified the feedback loop. In Week 3, they use the **5C architecture** to trace how a camera measurement becomes a control action and how that action affects the next measurement.
+In the topic 1, students identified the feedback loop. In this topic, they use the **5C architecture** to trace how a camera measurement becomes a control action and how that action affects the next measurement.
 
 ## Learning outcomes
 
