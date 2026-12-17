@@ -49,7 +49,7 @@ The ball is moving in the positive $x$ and negative $y$ directions. Use the **ac
 
 Ask students why a stationary ball can still appear to have a nonzero estimated velocity. Small frame-to-frame position errors can be amplified when divided by a short time interval.
 
-## 3. Lab 4 — Track the ball and estimate its motion (90 minutes)
+## 3. Lab 3 — Track the ball and estimate its motion (90 minutes)
 
 **Materials:** Ball-on-plate rig, fixed overhead camera, a ruler or labeled calibration grid, and a laptop with Python and OpenCV. An instructor-provided video with calibration points and timestamps can support the same analysis.
 
