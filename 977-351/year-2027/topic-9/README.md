@@ -38,7 +38,7 @@ $$
 
 Suppose the learned model predicts an additional displacement of $-0.3$ mm. Its prediction is **10.7 mm**. If the next camera measurement is **10.8 mm**, the absolute error is **0.2 mm** for the baseline and **0.1 mm** for the learned model. This example illustrates how to score a prediction. The lab checks whether the improvement persists across held-out runs and affects actual control performance.
 
-## 3. Lab 10 — Train, evaluate, and test the predictor (90 minutes)
+## 3. Lab 9 — Train, evaluate, and test the predictor (90 minutes)
 
 **Materials:** Ball-on-plate rig, Week 6 PD controller, timestamped motion logs, and Python with a regression library. Start with one axis so the effect of the predictor is easier to isolate.
 
