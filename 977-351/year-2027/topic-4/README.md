@@ -37,7 +37,7 @@ Suppose Servo X is commanded **100 µs above its calibrated level setting**, whi
 
 These illustrative measurements show why the calibration table needs **two tilt measurements for every command pair**. Use measurements in both command directions to check whether a single gain is a reasonable approximation near level.
 
-## 3. Lab 5 — Build and calibrate the two-axis plate (90 minutes)
+## 3. Lab 4 — Build and calibrate the two-axis plate (90 minutes)
 
 **Materials:** Plate and support mechanism, two servos with linkages, microcontroller, suitable servo supply, and a digital inclinometer or plate-mounted tilt sensor. Remove the ball during assembly and calibration.
 
