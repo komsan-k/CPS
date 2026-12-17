@@ -38,7 +38,7 @@ Suppose the controller updates every **50 ms**, declares a tracking fault when t
 
 Ask students to identify which timestamps prove the response occurred as specified. The log needs the **last valid frame**, the **fault transition**, and the **level command**. A dashboard screenshot alone cannot establish their order or timing.
 
-## 3. Lab 11 — Integrate the CPS and inject faults (90 minutes)
+## 3. Lab 10 — Integrate the CPS and inject faults (90 minutes)
 
 **Materials:** Ball-on-plate rig, Week 6 controller, Week 7 digital twin, Week 8 operator interface, Week 10 predictor, and a timestamped logger.
 
