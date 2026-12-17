@@ -40,7 +40,7 @@ Consider an illustrative **100 L tank**. The controller checks water volume ever
 
 The two thresholds provide **hysteresis**. Ask students what the display should show if the sensor stops reporting at 60 s. The last recorded volume may still be useful as history, but the current service status should show **“Level unavailable”** or **“Last updated at …”** rather than presenting 56 L as a live reading.
 
-## 3. Lab 9 — Design a stakeholder-facing infrastructure CPS (90 minutes)
+## 3. Lab 8 — Design a stakeholder-facing infrastructure CPS (90 minutes)
 
 **Materials:** Week 8 operator interface as a reference, a laptop with Node-RED, Python, or a spreadsheet, and the simulated tank scenario above.
 
