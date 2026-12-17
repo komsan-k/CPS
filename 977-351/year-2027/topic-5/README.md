@@ -47,7 +47,7 @@ The target is $0$ mm. The ball is at $+20$ mm and moving **toward** the target a
 
 Both controllers request a tilt toward the target. The PD controller requests a smaller tilt because the ball is already moving toward it. These gains are for the worked example. Students tune their own rig within its calibrated limits.
 
-## 3. Lab 6 — Close the loop and balance the ball (90 minutes)
+## 3. Lab 5 — Close the loop and balance the ball (90 minutes)
 
 **Materials:** Calibrated two-servo plate, Week 4 camera tracker, Week 5 servo calibration table, and a local controller running on the microcontroller or host computer.
 
