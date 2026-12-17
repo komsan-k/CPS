@@ -38,7 +38,7 @@ The target is at the plate center, $x_{\text{target}}=0$ mm. A valid measurement
 
 Ask students to explain the difference between **Cognition**, which selects the correction, and **Configuration**, which applies it.
 
-## 3. Lab 3 — Map and test the ball-on-plate system (90 minutes)
+## 3. Lab 2 — Map and test the ball-on-plate system (90 minutes)
 
 **Materials:** Recorded or synthetic ball-position data and a laptop running Node-RED or Python. Students work with one axis in this lab before applying the same architecture to the two-axis prototype.
 
