@@ -34,7 +34,7 @@ The ball is being balanced in **Automatic** mode when the camera loses sight of 
 
 Ask students to compare **“Sensor error”** with **“Tracking lost. Restore the camera view.”** Discuss which message helps an unfamiliar operator recover and what confirmation the interface should provide after they act.
 
-## 3. Lab 8 — Design and test the operator interface (90 minutes)
+## 3. Lab 7 — Design and test the operator interface (90 minutes)
 
 **Materials:** Ball-on-plate rig, Week 6 local controller, camera tracker, and a dashboard or local interface. Node-RED can be used for monitoring and operator controls, with the feedback loop running locally on the rig.
 
