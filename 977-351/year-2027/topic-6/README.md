@@ -45,7 +45,7 @@ The coefficients $b$ and $c$ represent tilt response and damping. For illustrati
 
 A constant-velocity baseline predicts **19.00 mm**. The next camera measurement shows which prediction is closer for this step. Students assess the models over complete trials before drawing conclusions.
 
-## 3. Lab 7 — Build, validate, and use the twin (90 minutes)
+## 3. Lab 6 — Build, validate, and use the twin (90 minutes)
 
 **Materials:** Week 6 timestamped control logs, a live connection to the ball-on-plate rig, and Python or equivalent modeling software.
 
