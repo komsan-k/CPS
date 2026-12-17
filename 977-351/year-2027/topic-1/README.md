@@ -7,7 +7,7 @@ Students begin with a simple engineering question: **How can a computer keep a b
 
 ## Learning outcomes
 
-By the end of Week 1, students can:
+By the end of Topic 1, students can:
 
 1. Explain how sensing, computation, and actuation interact in a cyber-physical system (CPS).
 2. Identify the setpoint, measurement, control action, and disturbance in a ball-on-plate system.
