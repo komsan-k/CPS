@@ -4,7 +4,7 @@
 
 **Course outcome:** By the end of the course, students can design, build, and test an integrated CPS prototype and explain how its sensing, control, and validation methods apply to an infrastructure system.
 
-| Week and topic | Teaching focus | Ball-on-plate lab and deliverable |
+| Topic | Teaching focus | Ball-on-plate lab and deliverable |
 |---|---|---|
 | **1. Introduction to CPS and CPS labs around the world** | Identify the physical process, computation, sensing, actuation, and feedback. Compare research examples from UC Berkeley’s CHESS center, the Technical University of Munich’s CPS chair, and the Delta–NTU Corporate Laboratory in Singapore. [UC Berkeley CHESS](https://ptolemy.berkeley.edu/projects/chess/charter.htm), [TUM CPS Chair](https://rtsl.cps.mw.tum.de/), [NTU corporate laboratories](https://www.ntu.edu.sg/eee/research/corporate-laboratories) | **Lab 1 — Identify the feedback loop.** Observe how the ball responds to manual plate tilts or recorded trials. Draw the system boundary and label the measured, controlled, and manipulated variables. |
 | **2. Requirements and system design** | Translate a stakeholder problem into system requirements. Define acceptance criteria for position error, settling time, and response to loss of tracking. | **Lab 2 — Write the design brief.** Draw the hardware–software architecture, assign component interfaces, and prepare an acceptance-test plan. |
