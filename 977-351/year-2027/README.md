@@ -21,7 +21,7 @@
 
 ## Suggested setup
 
-Use a two-servo plate, an overhead camera, and a microcontroller or host computer. Keep the feedback loop local to the rig, with an optional Node-RED dashboard for telemetry and operator monitoring. Labs 1–3 can use recorded data while teams prepare their hardware.
+Use a two-servo plate, an overhead camera, and a microcontroller or host computer. Keep the feedback loop local to the rig, with an optional Node-RED dashboard for telemetry and operator monitoring. 
 
 ## Assessment evidence
 
