@@ -1,4 +1,4 @@
-# SYS-301 Cyber-Physical Systems — 12-Week Course Plan
+# 977-351 Cyber-Physical Systems — Course Plan
 
 **Design case:** Students build a two-axis ball-on-plate cyber-physical system (CPS). An overhead camera measures the ball’s position, software computes a control action at discrete time intervals, and two servo motors tilt the plate. Students first stabilize the ball at a target position, then add live monitoring, a digital twin, and a Physical AI feature.
 
